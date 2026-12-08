@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153a52">
+  <meta name="description" content="Kisi-kisi, materi, mind map, dan latihan Informatika kelas IX.">
+  <title>Jelajah Informatika IX</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke materi</a>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Jelajah Informatika, beranda">
+      <span class="brand-mark" aria-hidden="true">IX</span>
+      <span class="brand-copy"><strong>Jelajah Informatika</strong><small>Belajar bareng kelas IX</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#kisi-kisi">Kisi-kisi</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow">MISI BELAJAR DIGITAL</p>
+        <h1>Siap menjelajah dunia <span>Informatika?</span></h1>
+        <p class="hero-intro">Pahami idenya, lihat hubungan antarkonsep, lalu coba latihan singkat. Belajar santai, tetap aman dan cerdas.</p>
+        <a class="primary-button" href="#kisi-kisi">Mulai dari kisi-kisi <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-sticker sticker-top">IDE</div>
+        <div class="hero-device"><span>101</span><i></i><i></i><i></i></div>
+        <div class="hero-sticker sticker-bottom">AMAN + KREATIF</div>
+      </div>
+      <div class="hero-stats" aria-label="Cakupan belajar">
+        <span><strong>6</strong> topik utama</span>
+        <span><strong>2</strong> cara belajar</span>
+        <span><strong>Tanpa</strong> login</span>
+      </div>
+    </section>
+
+    <section class="blueprint-section" id="kisi-kisi" aria-labelledby="blueprint-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PETA BELAJAR</p>
+          <h2 id="blueprint-title">Pilih topikmu</h2>
+        </div>
+        <p class="section-note">Lihat materi, indikator, dan jumlah soal. Ketuk kartu untuk membuka penjelasan lengkap.</p>
+      </div>
+      <label class="search-wrap" for="topic-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="topic-search" type="search" placeholder="Cari topik, misalnya blog atau malware" autocomplete="off">
+      </label>
+      <div class="topic-grid" id="topic-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>Topik belum ditemukan. Coba kata kunci lain.</p>
+    </section>
+
+    <section class="detail-section" id="topic-detail" hidden aria-labelledby="detail-title">
+      <button class="back-button" id="back-button" type="button"><span aria-hidden="true">←</span> Kembali ke kisi-kisi</button>
+      <div class="detail-heading" id="detail-heading"></div>
+      <div class="view-switch" role="group" aria-label="Pilih tampilan materi">
+        <button type="button" class="view-button is-active" data-view="reading" aria-pressed="true">Bacaan</button>
+        <button type="button" class="view-button" data-view="mindmap" aria-pressed="false">Mind map</button>
+      </div>
+      <div class="lesson-panel" id="reading-view"></div>
+      <div class="mindmap-panel" id="mindmap-view" hidden></div>
+      <section class="practice-section" aria-labelledby="practice-title">
+        <div class="practice-heading">
+          <p class="eyebrow">COBA SENDIRI</p>
+          <h2 id="practice-title">Latihan singkat</h2>
+          <p>Soal latihan dibuat berbeda dari soal ujian. Pilih jawaban untuk melihat umpan baliknya.</p>
+        </div>
+        <div class="practice-list" id="practice-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true">IX</span><strong>Jelajah Informatika</strong></div>
+    <p>Materi belajar kelas IX - gunakan teknologi dengan kreatif, kritis, dan bertanggung jawab.</p>
+    <a href="#beranda">Kembali ke atas ↑</a>
+  </footer>
+</body>
+</html>
